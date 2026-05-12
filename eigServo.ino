@@ -33,10 +33,10 @@ void loop() {
   Serial.println(distance);
   delay(50);
 
-  // If Distance is more than 30cm, the Servo spins anticlockwise, else it spins clockwise.
+  // If Distance is more than 30cm, the Servo spins anticlockwise, else it stops.
   if (distance > 30) {
     myServo.write(0);
   } else {
-    myServo.write(180);
+    myServo.write(90);
   }
 }
